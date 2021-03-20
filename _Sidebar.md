@@ -1,4 +1,4 @@
-<h1 align="center">Infernal Expansion Wiki</h1>
+<h1 align="center">Wiki Menu</h1>
 
 [Home](./Home)
 
