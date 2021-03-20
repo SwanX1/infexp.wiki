@@ -1,6 +1,6 @@
 ### Voline Eat Loot Table Format
 
-
+If you're modifying this with a datapack, put the JSON file in `data/infernalexp/custom/voline_eat_table.json`.
 
 Template:
 ```json
